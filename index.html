@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Quantum Core v4.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quantum-bg"></div>
+    
+    <div class="app-container">
+        <nav class="side-nav glass">
+            <div class="logo">Q</div>
+            <div class="nav-links">
+                <button class="active" onclick="switchTab('stats')">📊</button>
+                <button onclick="switchTab('security')">🛡️</button>
+                <button onclick="switchTab('terminal')">⌨️</button>
+                <button onclick="switchTab('media')">🎵</button>
+            </div>
+            <div class="settings">⚙️</div>
+        </nav>
+
+        <main class="main-content">
+            <header class="glass-header glass">
+                <div class="info">
+                    <span id="currentDate">27 APREL, 2026</span>
+                    <h2 id="tabTitle">TIZIM STATISTIKASI</h2>
+                </div>
+                <div class="status-group">
+                    <div class="status-item">CPU: <span id="cpuLoad">0%</span></div>
+                    <div class="status-item">RAM: 4.2GB</div>
+                </div>
+            </header>
+
+            <div class="grid-layout">
+                <div id="statsTab" class="tab-content active">
+                    <div class="card glass chart-card">
+                        <h3>Tarmoq Faolligi</h3>
+                        <div class="chart-container">
+                            <canvas id="liveChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="card glass counter-card">
+                        <h3>Himoyalangan Ma'lumotlar</h3>
+                        <div class="counter" id="dataCounter">1,024,500</div>
+                    </div>
+                </div>
+
+                <div id="terminalTab" class="tab-content">
+                    <div class="terminal glass">
+                        <div class="term-log" id="termLog"></div>
+                        <div class="input-line">
+                            <span>></span>
+                            <input type="text" id="termInput" autofocus>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
